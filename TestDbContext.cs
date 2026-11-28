@@ -350,24 +350,24 @@ public class User
     /// <summary>
     /// Home street address
     /// </summary>
-    public string Address { get; set; } = string.Empty;
+    public string HomeAddress { get; set; } = string.Empty;
 
     [Comment("City of residence")]
-    public string City { get; set; } = string.Empty;
+    public string HomeCity { get; set; } = string.Empty;
 
     /// <summary>
     /// State or province
     /// </summary>
-    public string State { get; set; } = string.Empty;
+    public string HomeState { get; set; } = string.Empty;
 
     [Comment("ZIP or postal code")]
-    public string PostalCode { get; set; } = string.Empty;
+    public string HomePostalCode { get; set; } = string.Empty;
 
     /// <summary>
     /// Country of residence
     /// </summary>
     [Comment("Country code")]
-    public string Country { get; set; } = string.Empty;
+    public string HomeCountry { get; set; } = string.Empty;
 
     [Comment("Emergency contact name")]
     public string EmergencyContactName { get; set; } = string.Empty;
@@ -503,16 +503,16 @@ public class Project
     /// Project display name
     /// </summary>
     [Comment("Project name")]
-    public string Name { get; set; } = string.Empty;
+    public string Title { get; set; } = string.Empty;
 
     [Comment("Detailed project description")]
-    public string Description { get; set; } = string.Empty;
+    public string Summary { get; set; } = string.Empty;
 
     /// <summary>
     /// Short project code
     /// </summary>
     [Comment("Project code - used in tracking")]
-    public string Code { get; set; } = string.Empty;
+    public string TrackingCode { get; set; } = string.Empty;
 
     [Comment("Priority level - High, Medium, Low")]
     public string Priority { get; set; } = string.Empty;

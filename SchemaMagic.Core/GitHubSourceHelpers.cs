@@ -23,6 +23,11 @@ internal static partial class GitHubSourceHelpers
 		return segments.Length >= 2 ? (segments[0], segments[1]) : null;
 	}
 
+	public static string DecodeFileContent(string? encodedContent, string? content) =>
+		encodedContent is not null
+			? System.Text.Encoding.UTF8.GetString(Convert.FromBase64String(encodedContent))
+			: content ?? string.Empty;
+
 	public static bool IsDbContextFile(string content) =>
 		content.Contains("DbContext", StringComparison.OrdinalIgnoreCase)
 		&& (content.Contains("class", StringComparison.OrdinalIgnoreCase)

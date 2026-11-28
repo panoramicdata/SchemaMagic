@@ -37,13 +37,13 @@ public class Company
 	/// The official registered business name
 	/// </summary>
 	[Comment("Official company name as registered with business authorities")]
-	public string Name { get; set; } = string.Empty;
+	public string LegalName { get; set; } = string.Empty;
 
 	/// <summary>
 	/// The industry sector the company operates in (e.g., Technology, Healthcare, Finance)
 	/// </summary>
 	[Comment("Industry classification - used for reporting and analysis")]
-	public string Industry { get; set; } = string.Empty;
+	public string Sector { get; set; } = string.Empty;
 
 	/// <summary>
 	/// Primary headquarters location
@@ -90,7 +90,7 @@ public class Company
 	/// <summary>
 	/// Collection of all employees working for this company
 	/// </summary>
-	public ICollection<User> Employees { get; set; } = new List<User>();
+	public ICollection<User> Staff { get; set; } = new List<User>();
 }
 
 /// <summary>
@@ -106,19 +106,19 @@ public class User
 	/// User's given name (first name)
 	/// </summary>
 	[Comment("Given name - required for user identification")]
-	public string FirstName { get; set; } = string.Empty;
+	public string GivenName { get; set; } = string.Empty;
 
 	/// <summary>
 	/// User's family name (surname)
 	/// </summary>
 	[Comment("Family name/surname - required for formal communications")]
-	public string LastName { get; set; } = string.Empty;
+	public string FamilyName { get; set; } = string.Empty;
 
 	/// <summary>
 	/// Primary email address used for system login and communications
 	/// </summary>
 	[Comment("Primary email address - must be unique across all users")]
-	public string Email { get; set; } = string.Empty;
+	public string EmailAddress { get; set; } = string.Empty;
 
 	[Comment("Hashed password for authentication - never store plain text")]
 	public string PasswordHash { get; set; } = string.Empty;

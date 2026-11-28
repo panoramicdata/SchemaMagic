@@ -318,6 +318,11 @@ Quick publish:
 .\Publish.ps1 -DryRun -PublishToNuGet
 ```
 
+## Breaking changes
+
+- The `DbContextFileInfo` type, which the command-line tool uses for DbContext files found in a GitHub repository, moved into the `SchemaMagic.Core` namespace and is now public in `SchemaMagic.Core`. Code that referenced it as `SchemaMagic.DbContextFileInfo` must reference `SchemaMagic.Core.DbContextFileInfo`.
+- The web application's `DbContextInfo` type was removed; `GitHubService.FindDbContextFilesAsync` now returns `List<DbContextFileInfo>` (the shared `SchemaMagic.Core` type with the same four properties).
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.

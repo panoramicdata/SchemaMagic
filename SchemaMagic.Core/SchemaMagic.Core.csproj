@@ -41,12 +41,23 @@
     <EmbeddedResource Include="..\Templates\settings.js" Link="Templates\settings.js" />
     <EmbeddedResource Include="..\Templates\layout-metrics.js" Link="Templates\layout-metrics.js" />
     <EmbeddedResource Include="..\Templates\force-directed-layout.js" Link="Templates\force-directed-layout.js" />
+    <EmbeddedResource Include="..\Templates\force-directed-layout-component.js" Link="Templates\force-directed-layout-component.js" />
+    <EmbeddedResource Include="..\Templates\force-directed-layout-ordering.js" Link="Templates\force-directed-layout-ordering.js" />
+    <EmbeddedResource Include="..\Templates\force-directed-layout-packing.js" Link="Templates\force-directed-layout-packing.js" />
     <EmbeddedResource Include="..\Templates\schema-generation.js" Link="Templates\schema-generation.js" />
     <EmbeddedResource Include="..\Templates\table-generation.js" Link="Templates\table-generation.js" />
+    <EmbeddedResource Include="..\Templates\table-generation-layout.js" Link="Templates\table-generation-layout.js" />
+    <EmbeddedResource Include="..\Templates\table-generation-properties.js" Link="Templates\table-generation-properties.js" />
     <EmbeddedResource Include="..\Templates\table-grouping.js" Link="Templates\table-grouping.js" />
+    <EmbeddedResource Include="..\Templates\table-grouping-rules-ui.js" Link="Templates\table-grouping-rules-ui.js" />
+    <EmbeddedResource Include="..\Templates\table-grouping-actions.js" Link="Templates\table-grouping-actions.js" />
     <EmbeddedResource Include="..\Templates\property-utilities.js" Link="Templates\property-utilities.js" />
+    <EmbeddedResource Include="..\Templates\property-navigation.js" Link="Templates\property-navigation.js" />
+    <EmbeddedResource Include="..\Templates\property-icons.js" Link="Templates\property-icons.js" />
     <EmbeddedResource Include="..\Templates\table-interaction.js" Link="Templates\table-interaction.js" />
     <EmbeddedResource Include="..\Templates\relationships.js" Link="Templates\relationships.js" />
+    <EmbeddedResource Include="..\Templates\relationship-notation.js" Link="Templates\relationship-notation.js" />
+    <EmbeddedResource Include="..\Templates\relationship-lines.js" Link="Templates\relationship-lines.js" />
     <EmbeddedResource Include="..\Templates\controls.js" Link="Templates\controls.js" />
   </ItemGroup>
   <ItemGroup>

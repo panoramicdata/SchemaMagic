@@ -23,12 +23,23 @@ public static class ModularHtmlTemplate
 		"settings.js",
 		"layout-metrics.js",
 		"force-directed-layout.js",
+		"force-directed-layout-component.js",
+		"force-directed-layout-ordering.js",
+		"force-directed-layout-packing.js",
 		"schema-generation.js",
 		"table-generation.js",
+		"table-generation-layout.js",
+		"table-generation-properties.js",
 		"property-utilities.js",
+		"property-navigation.js",
+		"property-icons.js",
 		"table-interaction.js",
 		"relationships.js",
+		"relationship-notation.js",
+		"relationship-lines.js",
 		"table-grouping.js",
+		"table-grouping-rules-ui.js",
+		"table-grouping-actions.js",
 		"controls.js"
 	];
 
